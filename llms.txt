@@ -1,0 +1,3 @@
+# Spriggo
+> Guides de santé des plantes et application de diagnostic par photo.
+- [Oïdium sur plantes](https://spriggo.site/oidium-plantes-reconnaitre-traiter/): symptômes, traitements autorisés, prévention
